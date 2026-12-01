@@ -12,23 +12,15 @@ Antes de este ejercicio no conocía el modelo C4. Me parece interesante porque p
 
 ### C1 - Contexto
 
-![Diagrama C1 - Contexto](./images/c1-contexto.svg)
-
-[Abrir el archivo editable C1](./C1-contexto.drawio)
+![Diagrama C1 - Contexto](./img/C1-contexto.drawio.png)
 
 ### C2 - Contenedores
 
-![Diagrama C2 - Contenedores](./images/c2-contenedores.svg)
-
-[Abrir el archivo editable C2](./C2-contenedores.drawio)
+![Diagrama C2 - Contenedores](./img/C2-contenedores.drawio.png)
 
 ### C3 - Componentes
 
-![Diagrama C3 - Componentes](./images/c3-componentes.svg)
-
-[Abrir el archivo editable C3](./C3-componentes.drawio)
-
-Los archivos `.drawio` se pueden abrir y editar en [diagrams.net](https://app.diagrams.net/) mediante **File → Open From → Device**. Para compartirlos, descárgalos o súbelos a SharePoint y comparte allí el enlace; este repositorio no tiene acceso a la cuenta de SharePoint.
+![Diagrama C3 - Componentes](./img/C3-componentes.drawio.png)
 
 ## Lógica de diseño
 
